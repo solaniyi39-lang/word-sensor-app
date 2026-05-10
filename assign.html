@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Word Sensor App</title>
+
+    <link rel="stylesheet" href="assign.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Word Sensor App</h1>
+
+        <input type="text" id="writtenTag" placeholder="Type something here">
+
+        <button onclick="moveValue()">
+            Click Here
+        </button>
+
+        <div id="second">
+            Output will show here
+        </div>
+
+    </div>
+
+    <!-- <script src="script.js"></script> -->
+
+</body>
+</html>
+<script>
+    let inputElement = document.getElementById("writtenTag");
+    let divElement = document.getElementById("second");
+    
+    function moveValue() {
+        let text = inputElement.value.replace("shit" , "****").replace("fuck" , "****").replace("stupid" , "******").replace("foolish" , "*******");
+        console.log(text);
+        // text.replace("shit" , "******")
+
+        divElement.innerHTML = text;
+        
+    }
+</script>
